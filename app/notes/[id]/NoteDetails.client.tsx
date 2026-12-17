@@ -10,7 +10,11 @@ export default function NoteDetailsClient() {
     data: note,
     isPending,
     error,
-  } = useQuery({ queryKey: ["note", id], queryFn: () => fetchNoteById(id) });
+  } = useQuery({
+    queryKey: ["note", id],
+    refetchOnMount: false,
+    queryFn: () => fetchNoteById(id),
+  });
   return (
     <main className={css.main}>
       <Link href="/notes">Back to notes</Link>
