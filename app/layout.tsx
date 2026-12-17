@@ -8,14 +8,23 @@ export const metadata: Metadata = {
   title: "NoteHub",
   description: "Organize your personal notes",
 };
-export default function Layout({ children }: { children: ReactNode }) {
+export default function Layout({
+  children,
+  modal,
+}: {
+  children: ReactNode;
+  modal: ReactNode;
+}) {
   return (
     <html lang="en">
       <body>
-        <Header />
-        <TanStackProvider>{children}</TanStackProvider>
-        <div id="modal-root" />
-        <Footer />
+        <TanStackProvider>
+          <Header />
+          {children}
+          {modal}
+          <div id="modal-root" />
+          <Footer />
+        </TanStackProvider>
       </body>
     </html>
   );
