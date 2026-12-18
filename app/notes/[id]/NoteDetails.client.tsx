@@ -17,7 +17,7 @@ export default function NoteDetailsClient() {
   });
   return (
     <main className={css.main}>
-      <Link href="/notes">Back to notes</Link>
+      <Link href="/notes/filter/all">Back to notes</Link>
       {isPending ? (
         <p role="status">Loading note…</p>
       ) : error ? (
