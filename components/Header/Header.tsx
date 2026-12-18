@@ -6,7 +6,7 @@ export default function Header() {
       <Link href="/">NoteHub</Link>
       <nav aria-label="Main navigation">
         <Link href="/">Home</Link>
-        <Link href="/notes">Notes</Link>
+        <Link href="/notes/filter/all">Notes</Link>
       </nav>
     </header>
   );
